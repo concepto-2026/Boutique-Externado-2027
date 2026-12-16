@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique Externado 2027</title>
+<meta name="claude:search" content="Presentación web de la colección Boutique Externado 2027, propuesta de Serranía. Muestra el concepto general y tres secciones: hoodies inspirados en aves bogotanas, buzos cuello redondo y camisetas inspirados en el museo del Externado, y gorras. En cada prenda se elige diseño y color, y cambian a la vez la foto de modelos y la foto de producto. Página de una sola columna, en verde oscuro, marfil y dorado, con tipografía serif.">
+<meta property="og:title" content="Boutique Externado 2027">
+<meta property="og:description" content="Colección universitaria: naturaleza, conocimiento y legado. Propuesta de Serranía.">
+<meta property="og:image" content="thumb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: página única, una columna de secciones. Marfil de archivo como papel, verde oscuro universitario para portada y bandas,
+   dorado envejecido como acento, serif de grabado para títulos y Montserrat (Serranía) para texto. */
+:root{--ink:#15201b;--green:#143528;--green2:#1d4a39;--paper:#f6f2ea;--card:#efeeeb;--white:#fff;--line:#d9d2c4;--mute:#5f675f;--gold:#a9853f;--gold2:#d9bf86;--wine:#6a1d2b;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Montserrat","Segoe UI",Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,h4{text-wrap:balance;margin:0}
+p{text-wrap:pretty}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.eyebrow{font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(246,242,234,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:20px;padding:0 clamp(16px,4vw,48px);height:56px}
+.nav .logo{flex:none;display:block}
+.nav .logo img{height:22px;width:auto;max-width:none}
+.nav nav{min-width:0;margin-left:auto}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:clamp(14px,2.4vw,30px);overflow-x:auto;scrollbar-width:none;min-width:0}
+.nav ul::-webkit-scrollbar{display:none}
+.nav a{text-decoration:none;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--green);white-space:nowrap;padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a.on{border-bottom-color:var(--gold)}
+@media(max-width:760px){.nav{flex-direction:column;height:auto;gap:4px;padding:12px 0 0}.nav .logo img{height:24px}.nav nav{margin:0;width:100%}.nav ul{padding:0 16px;gap:18px}.nav a{padding:8px 0 10px}html{scroll-padding-top:96px}}
+</style>
+<header class="nav">
+<a class="logo" href="https://catalogo.serrania.co/catalogo/" target="_blank" rel="noopener" aria-label="Serranía, abrir catálogo"><img src="img/serrania.png" alt="Serranía" width="640" height="122"></a>
+<nav aria-label="Secciones"><ul>
+<li><a href="#concepto">Concepto</a></li>
+<li><a href="#hoodies">01 Hoodies</a></li>
+<li><a href="#buzos-camisetas">02 Buzos y camisetas</a></li>
+<li><a href="#gorras">03 Gorras</a></li>
+</ul></nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--green);color:#f3ecdc;min-height:min(86vh,860px)}
+.hero .txt{padding:clamp(28px,5vw,72px) clamp(20px,4.5vw,64px);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.hero .eyebrow{color:var(--gold2)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.8rem,6vw,5.4rem);line-height:.95;letter-spacing:.005em;margin-top:18px}
+.hero h1 em{display:block;font-style:italic;font-weight:400;color:var(--gold2);font-size:.62em;letter-spacing:.08em;margin-top:.18em}
+.hero .rule{width:64px;height:1px;background:var(--gold2);margin:clamp(22px,3vw,36px) 0 18px}
+.hero h2{font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--gold2);margin-bottom:12px}
+.hero .lead{font-family:var(--serif);font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.3;margin:0 0 14px;max-width:26em}
+.hero .body{font-weight:300;font-size:.95rem;margin:0;max-width:34em;color:#e3dccb}
+.hero .pic{position:relative;min-height:320px}
+.hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.hero .pic{order:-1;aspect-ratio:16/10;min-height:0}}
+</style>
+<section class="hero" id="concepto">
+<div class="txt">
+<p class="eyebrow">Colección · Universidad Externado de Colombia</p>
+<h1>Boutique Externado <em>2027</em></h1>
+<div class="rule" aria-hidden="true"></div>
+<h2>Concepto general</h2>
+<p class="lead">Una colección que interpreta la identidad del Externado desde tres perspectivas: el patrimonio natural de Bogotá, el pensamiento académico y la tradición universitaria.</p>
+<p class="body">Cada prenda se convierte en una expresión de pertenencia, reinterpretando estos elementos a través de una estética universitaria contemporánea, con influencias gráficas vintage, ilustraciones editoriales y detalles de inspiración histórica.</p>
+</div>
+<div class="pic"><img src="img/cover.webp" alt="Gorra azul navy bordada «Externado» sobre una pila de prendas dobladas en crema, vinotinto y café, encima de una mesa de madera" width="2200" height="1235" class="ph"></div>
+</section>
+
+<style>
+.story{padding:clamp(48px,7vw,104px) clamp(16px,6vw,96px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:center}
+.story .eyebrow{color:var(--gold)}
+.story blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1.08;font-weight:500;color:var(--green)}
+.story .copy{font-weight:300;font-size:1.02rem;max-width:44ch;margin:22px 0 0}
+.story .copy strong{font-weight:600;color:var(--green)}
+.pillars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+.pillars a{display:block;text-decoration:none;overflow:hidden;background:var(--green);color:#fff}
+.pillars .im{display:block;aspect-ratio:1100/1014;overflow:hidden}
+.pillars img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.pillars li:nth-child(2) img{object-position:22% 50%}
+.pillars a:hover img{transform:scale(1.05)}
+.pillars .cap{display:block;padding:12px 14px 14px}
+.pillars small{display:block;font-size:.62rem;letter-spacing:.24em;font-weight:600;color:var(--gold2)}
+.pillars b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(1.1rem,1.7vw,1.55rem);line-height:1.1}
+.pillars .cap>span{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;margin-top:4px;color:#e6e0d2}
+@media(max-width:900px){.story{grid-template-columns:1fr}}
+
+</style>
+<section class="story" aria-label="Narrativa de la colección">
+<div>
+<blockquote>Una universidad también se reconoce por aquello que representa.</blockquote>
+<p class="copy">Su territorio, su historia y las ideas que transmite construyen una identidad que permanece más allá de sus espacios académicos.</p>
+<p class="copy">Esta colección recoge esos elementos y los transforma en prendas para llevar con orgullo: <strong>naturaleza, conocimiento y legado.</strong></p>
+</div>
+<ul class="pillars">
+<li><a href="#hoodies"><span class="im"><img src="img/p1.webp" alt="" width="1100" height="1018" loading="lazy" decoding="async"></span><span class="cap"><small>01</small><b>Naturaleza</b><span>Hoodies</span></span></a></li>
+<li><a href="#buzos-camisetas"><span class="im"><img src="img/b1_m.webp" alt="" width="1800" height="1011" loading="lazy" decoding="async"></span><span class="cap"><small>02</small><b>Conocimiento</b><span>Buzos y camisetas</span></span></a></li>
+<li><a href="#gorras"><span class="im"><img src="img/g_all.webp" alt="" width="1800" height="1011" loading="lazy" decoding="async"></span><span class="cap"><small>03</small><b>Legado</b><span>Gorras</span></span></a></li>
+</ul>
+</section>
+
+<style>
+.sec{border-top:1px solid var(--line)}
+.sec>header{background:var(--green);color:#f3ecdc;padding:clamp(36px,5.5vw,80px) clamp(16px,6vw,96px);display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.1fr);gap:clamp(18px,4vw,64px);align-items:center}
+.sec .big{font-family:var(--serif);font-size:clamp(4.5rem,11vw,9.5rem);line-height:.8;font-weight:400;font-style:italic;color:var(--gold2);margin:0;font-variant-numeric:lining-nums}
+.sec header .eyebrow{color:var(--gold2)}
+.sec h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.2vw,3.5rem);line-height:1;margin-top:10px}
+.sec .insp{margin:0 0 10px;font-size:.8rem;letter-spacing:.04em;color:var(--gold2)}
+.sec .insp b{font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:.66rem;margin-right:.5em}
+.sec .desc{margin:0;font-weight:300;font-size:1.02rem;max-width:46ch;color:#e9e3d4}
+@media(max-width:900px){.sec>header{grid-template-columns:auto minmax(0,1fr)}.sec>header>div:last-child{grid-column:1/-1}}
+
+.item{border-bottom:1px solid var(--line)}
+.piece{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.left{display:flex;flex-direction:column;min-width:0;background:var(--ink)}
+.photo{position:relative;background:#22302a;overflow:hidden;aspect-ratio:16/9}
+.photo figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .55s ease}
+.photo figure.on{opacity:1}
+.photo img{width:100%;height:100%;object-fit:cover}
+.count{position:absolute;left:14px;bottom:12px;margin:0;padding:4px 10px;border-radius:999px;background:rgba(15,25,20,.55);font-size:.66rem;letter-spacing:.2em;font-weight:600;color:#fff;font-variant-numeric:tabular-nums;z-index:2}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:clamp(40px,4vw,52px);aspect-ratio:1;border-radius:50%;border:0;background:rgba(255,255,255,.94);box-shadow:0 6px 16px rgba(0,0,0,.25);display:grid;place-items:center;z-index:3;transition:transform .15s}
+.arrow:hover{transform:translateY(-50%) scale(1.08)}
+.arrow svg{width:38%;height:38%;stroke:var(--green);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.arrow.prev{left:14px}.arrow.next{right:14px}
+.panel{background:var(--card);padding:clamp(20px,2.6vw,36px) clamp(14px,2vw,28px) clamp(18px,2.4vw,30px);display:flex;flex-direction:column;min-width:0}
+.panel header{text-align:center}
+.panel .num{margin:0;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.panel h3{font-family:var(--serif);font-size:clamp(1.7rem,2.8vw,2.5rem);font-weight:500;line-height:1.05;color:var(--green);margin-top:4px}
+.panel .tag{margin:4px 0 0;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.stage{position:relative;aspect-ratio:3/2;margin:10px 0 0}
+.stage figure{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s .45s}
+.stage figure.on{opacity:1;visibility:visible;transition:opacity .45s ease}
+.stage img{width:100%;height:100%;object-fit:contain;cursor:zoom-in;mix-blend-mode:multiply}
+.note{margin:8px auto 0;text-align:center;font-size:.84rem;font-weight:300;max-width:46ch;min-height:3.2em;color:#2b352f}
+.note i{font-family:var(--serif);font-size:1.12em;font-weight:500}
+.sw{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:auto;padding-top:14px}
+.sw button{display:flex;align-items:center;gap:9px;border:1px solid var(--line);background:var(--white);padding:7px 14px 7px 8px;border-radius:999px;text-align:left;transition:border-color .2s,box-shadow .2s}
+.sw button:hover{border-color:var(--green)}
+.sw button[aria-pressed="true"]{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.sw i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.18);flex:none}
+.sw span{font-size:.7rem;line-height:1.2;color:var(--mute)}
+.sw b{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--ink)}
+.details{flex:1;display:flex;flex-direction:column;background:var(--ink);color:#fff;padding-top:2px}
+.details ul{list-style:none;margin:0;padding:0;display:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;flex:1}
+.details ul.on{display:grid}
+.details li{display:flex}
+.tile{display:flex;flex-direction:column;width:100%;border:0;padding:0;background:#1d2823;text-align:left;color:#fff;cursor:zoom-in}
+.tile .im{display:block;position:relative;flex:1;min-height:clamp(120px,13vw,200px);overflow:hidden}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.06)}
+.tile .cap{display:block;padding:9px 12px 10px;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.photo.full{aspect-ratio:2525/1418}
+.photo.full img{cursor:zoom-in}
+.panel.bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px clamp(20px,4vw,56px);padding:clamp(18px,2.4vw,30px) clamp(16px,6vw,96px)}
+.panel.bar header{text-align:left}
+.panel.bar .note{margin:0;min-height:0;text-align:left}
+.panel.bar .sw{margin:0;padding:0}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--ink);border-bottom:2px solid var(--ink)}
+.duo figure{margin:0}
+.duo img{width:100%;height:auto;cursor:zoom-in}
+.solo .left{background:#e9e8e5;justify-content:center;padding:clamp(8px,2vw,28px)}
+.solo .stage{margin:0}
+.solo .panel{justify-content:center}
+.solo .note{min-height:3.2em}
+.solo .details{flex:none;background:none;padding:0;margin-top:14px}
+.solo .tile .im{min-height:0;aspect-ratio:1}
+.banner{margin:0;background:#d8c9b3}
+.banner img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 55%}
+@media(max-width:900px){.piece{display:flex;flex-direction:column}.left{display:contents}.photo{order:1}.panel{order:2}.details{order:3;flex:none}.solo .left{display:block}.solo .details{order:0}.tile .im{min-height:0;aspect-ratio:1}.note,.solo .note{min-height:0}.panel.bar{grid-template-columns:1fr;justify-items:center}.panel.bar header,.panel.bar .note{text-align:center}.duo{grid-template-columns:1fr}}
+@media(max-width:520px){.details ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main>
+<section class="sec" id="hoodies" aria-labelledby="s1-h">
+<header>
+<p class="big" aria-hidden="true">01</p>
+<div><p class="eyebrow">Hoodies</p><h2 id="s1-h">Naturaleza de nuestro territorio</h2></div>
+<div><p class="insp"><b>Inspiración</b>Aves nativas de Bogotá, especialmente la Tingua bogotana.</p><p class="desc">Ilustraciones naturalistas, trazos de grabado y composiciones sutiles que conectan la biodiversidad con el territorio que habita la Universidad.</p></div>
+</header>
+<article class="item " id="hoodie" data-piece aria-labelledby="hoodie-h">
+<div class="piece">
+<div class="left">
+<div class="photo">
+<figure data-ph="h1_m" class="on"><img src="img/h1_m.webp" alt="Dos modelos en el campus del Externado, de frente y de espalda, con el hoodie Tingua bogotana negro" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<figure data-ph="h2_m"><img src="img/h2_m.webp" alt="Dos modelos en el campus del Externado, de frente y de espalda, con el hoodie Tingua bogotana café" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<figure data-ph="h3_m"><img src="img/h3_m.webp" alt="Dos modelos en el campus del Externado, de frente y de espalda, con el hoodie Monjita bogotana verde" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<figure data-ph="h4_m"><img src="img/h4_m.webp" alt="Dos modelos en el campus del Externado, de frente y de espalda, con el hoodie Monjita bogotana crema" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<button class="arrow prev" type="button" aria-label="Opción anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow next" type="button" aria-label="Opción siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p class="count" aria-hidden="true"><span data-count>1</span> / 4</p></div>
+<div class="details" aria-label="Detalles de la prenda">
+<ul data-v="0" class="on">
+<li><button class="tile" type="button" data-zoom-src="img/h1_d1z.webp" data-zoom-alt="Aplique siliconado · Tingua bogotana · Negro"><span class="im"><img src="img/h1_d1.webp" alt="Aplique siliconado, hoodie Tingua bogotana negro" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h1_d2.webp" data-zoom-alt="Ilustración en la espalda · Tingua bogotana · Negro"><span class="im"><img src="img/h1_d2.webp" alt="Ilustración en la espalda, hoodie Tingua bogotana negro" width="312" height="320" loading="lazy" decoding="async"></span><span class="cap">Ilustración en la espalda</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h1_d3.webp" data-zoom-alt="Cordones · Tingua bogotana · Negro"><span class="im"><img src="img/h1_d3.webp" alt="Cordones, hoodie Tingua bogotana negro" width="312" height="314" loading="lazy" decoding="async"></span><span class="cap">Cordones</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h1_d4.webp" data-zoom-alt="Puño · Tingua bogotana · Negro"><span class="im"><img src="img/h1_d4.webp" alt="Puño, hoodie Tingua bogotana negro" width="312" height="311" loading="lazy" decoding="async"></span><span class="cap">Puño</span></button></li>
+</ul>
+<ul data-v="1">
+<li><button class="tile" type="button" data-zoom-src="img/h2_d1z.webp" data-zoom-alt="Aplique siliconado · Tingua bogotana · Café"><span class="im"><img src="img/h2_d1.webp" alt="Aplique siliconado, hoodie Tingua bogotana café" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h2_d2.webp" data-zoom-alt="Ilustración en la espalda · Tingua bogotana · Café"><span class="im"><img src="img/h2_d2.webp" alt="Ilustración en la espalda, hoodie Tingua bogotana café" width="312" height="320" loading="lazy" decoding="async"></span><span class="cap">Ilustración en la espalda</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h2_d3.webp" data-zoom-alt="Cordones · Tingua bogotana · Café"><span class="im"><img src="img/h2_d3.webp" alt="Cordones, hoodie Tingua bogotana café" width="312" height="314" loading="lazy" decoding="async"></span><span class="cap">Cordones</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h2_d4.webp" data-zoom-alt="Puño · Tingua bogotana · Café"><span class="im"><img src="img/h2_d4.webp" alt="Puño, hoodie Tingua bogotana café" width="312" height="311" loading="lazy" decoding="async"></span><span class="cap">Puño</span></button></li>
+</ul>
+<ul data-v="2">
+<li><button class="tile" type="button" data-zoom-src="img/h3_d1z.webp" data-zoom-alt="Aplique siliconado · Monjita bogotana · Verde"><span class="im"><img src="img/h3_d1.webp" alt="Aplique siliconado, hoodie Monjita bogotana verde" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h3_d2.webp" data-zoom-alt="Ilustración en la espalda · Monjita bogotana · Verde"><span class="im"><img src="img/h3_d2.webp" alt="Ilustración en la espalda, hoodie Monjita bogotana verde" width="312" height="320" loading="lazy" decoding="async"></span><span class="cap">Ilustración en la espalda</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h3_d3.webp" data-zoom-alt="Cordones · Monjita bogotana · Verde"><span class="im"><img src="img/h3_d3.webp" alt="Cordones, hoodie Monjita bogotana verde" width="312" height="314" loading="lazy" decoding="async"></span><span class="cap">Cordones</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h3_d4.webp" data-zoom-alt="Puño · Monjita bogotana · Verde"><span class="im"><img src="img/h3_d4.webp" alt="Puño, hoodie Monjita bogotana verde" width="312" height="311" loading="lazy" decoding="async"></span><span class="cap">Puño</span></button></li>
+</ul>
+<ul data-v="3">
+<li><button class="tile" type="button" data-zoom-src="img/h4_d1z.webp" data-zoom-alt="Aplique siliconado · Monjita bogotana · Crema"><span class="im"><img src="img/h4_d1.webp" alt="Aplique siliconado, hoodie Monjita bogotana crema" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h4_d2.webp" data-zoom-alt="Ilustración en la espalda · Monjita bogotana · Crema"><span class="im"><img src="img/h4_d2.webp" alt="Ilustración en la espalda, hoodie Monjita bogotana crema" width="312" height="320" loading="lazy" decoding="async"></span><span class="cap">Ilustración en la espalda</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h4_d3.webp" data-zoom-alt="Cordones · Monjita bogotana · Crema"><span class="im"><img src="img/h4_d3.webp" alt="Cordones, hoodie Monjita bogotana crema" width="312" height="314" loading="lazy" decoding="async"></span><span class="cap">Cordones</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/h4_d4.webp" data-zoom-alt="Puño · Monjita bogotana · Crema"><span class="im"><img src="img/h4_d4.webp" alt="Puño, hoodie Monjita bogotana crema" width="312" height="311" loading="lazy" decoding="async"></span><span class="cap">Puño</span></button></li>
+</ul>
+</div>
+</div>
+<div class="panel"><header><p class="num">Hoodie</p><h3 id="hoodie-h" data-name>Tingua bogotana</h3><p class="tag"><span data-color>Negro</span></p></header>
+<div class="stage">
+<figure data-v="0" class="on"><img src="img/h1_p.webp" alt="Hoodie Tingua bogotana, color Negro, vista de producto" width="1700" height="1121" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="1"><img src="img/h2_p.webp" alt="Hoodie Tingua bogotana, color Café, vista de producto" width="1700" height="1121" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="2"><img src="img/h3_p.webp" alt="Hoodie Monjita bogotana, color Verde, vista de producto" width="1700" height="1121" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="3"><img src="img/h4_p.webp" alt="Hoodie Monjita bogotana, color Crema, vista de producto" width="1700" height="1121" loading="lazy" decoding="async" data-zoom></figure>
+</div>
+<p class="note" data-note aria-live="polite"><i>Rallus semiplumbeus</i>. Tingua bogotana, ave endémica de Colombia; habita humedales y páramos de la Cordillera Oriental.</p>
+<div class="sw" role="group" aria-label="Elegir diseño y color">
+<button type="button" aria-pressed="true" data-photo="h1_m" data-name="Tingua bogotana" data-color="Negro" data-note="&lt;i&gt;Rallus semiplumbeus&lt;/i&gt;. Tingua bogotana, ave endémica de Colombia; habita humedales y páramos de la Cordillera Oriental."><i style="background:#1b1b1d"></i><span><b>Tingua</b>Negro</span></button>
+<button type="button" aria-pressed="false" data-photo="h2_m" data-name="Tingua bogotana" data-color="Café" data-note="&lt;i&gt;Rallus semiplumbeus&lt;/i&gt;. Tingua bogotana, ave endémica de Colombia; habita humedales y páramos de la Cordillera Oriental."><i style="background:#3f2a22"></i><span><b>Tingua</b>Café</span></button>
+<button type="button" aria-pressed="false" data-photo="h3_m" data-name="Monjita bogotana" data-color="Verde" data-note="&lt;i&gt;Chrysomus icterocephalus bogotensis&lt;/i&gt;. Monjita bogotana, subespecie endémica del altiplano cundiboyacense; habita los juncales de los humedales de Bogotá."><i style="background:#0e4a3b"></i><span><b>Monjita</b>Verde</span></button>
+<button type="button" aria-pressed="false" data-photo="h4_m" data-name="Monjita bogotana" data-color="Crema" data-note="&lt;i&gt;Chrysomus icterocephalus bogotensis&lt;/i&gt;. Monjita bogotana, subespecie endémica del altiplano cundiboyacense; habita los juncales de los humedales de Bogotá."><i style="background:#ece2cf"></i><span><b>Monjita</b>Crema</span></button>
+</div></div></div>
+</article>
+</section>
+
+<section class="sec" id="buzos-camisetas" aria-labelledby="s2-h">
+<header>
+<p class="big" aria-hidden="true">02</p>
+<div><p class="eyebrow">Buzos cuello redondo y camisetas</p><h2 id="s2-h">La luz del conocimiento</h2></div>
+<div><p class="insp"><b>Inspiración</b>Lema institucional <i>Lux non occidat</i>.</p><p class="desc">El conocimiento como una luz que permanece. Gráficas inspiradas en la luz, el pensamiento, los archivos históricos y el legado académico.</p></div>
+</header>
+<article class="item " id="buzo" data-piece aria-labelledby="buzo-h">
+<div class="piece">
+<div class="left">
+<div class="photo">
+<figure data-ph="b1_m" class="on"><img src="img/b1_m.webp" alt="Dos modelos en un jardín, de espalda y de frente, con el buzo Lux non occidat azul cielo" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<figure data-ph="b2_m"><img src="img/b2_m.webp" alt="Dos modelos en un jardín, de espalda y de frente, con el buzo Lux non occidat café" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<figure data-ph="b3_m"><img src="img/b3_m.webp" alt="Dos modelos en un jardín, de espalda y de frente, con el buzo The Archive azul navy" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<figure data-ph="b4_m"><img src="img/b4_m.webp" alt="Dos modelos en un jardín, de espalda y de frente, con el buzo The Archive vinotinto" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<button class="arrow prev" type="button" aria-label="Opción anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow next" type="button" aria-label="Opción siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p class="count" aria-hidden="true"><span data-count>1</span> / 4</p></div>
+<div class="details" aria-label="Detalles de la prenda">
+<ul data-v="0" class="on">
+<li><button class="tile" type="button" data-zoom-src="img/b1_d1.webp" data-zoom-alt="Cuello redondo · Lux non occidat · Azul cielo"><span class="im"><img src="img/b1_d1.webp" alt="Cuello redondo, buzo cuello redondo Lux non occidat azul cielo" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello redondo</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b1_d2z.webp" data-zoom-alt="Aplique siliconado · Lux non occidat · Azul cielo"><span class="im"><img src="img/b1_d2.webp" alt="Aplique siliconado, buzo cuello redondo Lux non occidat azul cielo" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b1_d3.webp" data-zoom-alt="Puño · Lux non occidat · Azul cielo"><span class="im"><img src="img/b1_d3.webp" alt="Puño, buzo cuello redondo Lux non occidat azul cielo" width="320" height="312" loading="lazy" decoding="async"></span><span class="cap">Puño</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b1_d4.webp" data-zoom-alt="Pretina · Lux non occidat · Azul cielo"><span class="im"><img src="img/b1_d4.webp" alt="Pretina, buzo cuello redondo Lux non occidat azul cielo" width="320" height="311" loading="lazy" decoding="async"></span><span class="cap">Pretina</span></button></li>
+</ul>
+<ul data-v="1">
+<li><button class="tile" type="button" data-zoom-src="img/b2_d1.webp" data-zoom-alt="Cuello redondo · Lux non occidat · Café"><span class="im"><img src="img/b2_d1.webp" alt="Cuello redondo, buzo cuello redondo Lux non occidat café" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello redondo</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b2_d2z.webp" data-zoom-alt="Aplique siliconado · Lux non occidat · Café"><span class="im"><img src="img/b2_d2.webp" alt="Aplique siliconado, buzo cuello redondo Lux non occidat café" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b2_d3.webp" data-zoom-alt="Puño · Lux non occidat · Café"><span class="im"><img src="img/b2_d3.webp" alt="Puño, buzo cuello redondo Lux non occidat café" width="320" height="312" loading="lazy" decoding="async"></span><span class="cap">Puño</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b2_d4.webp" data-zoom-alt="Pretina · Lux non occidat · Café"><span class="im"><img src="img/b2_d4.webp" alt="Pretina, buzo cuello redondo Lux non occidat café" width="320" height="311" loading="lazy" decoding="async"></span><span class="cap">Pretina</span></button></li>
+</ul>
+<ul data-v="2">
+<li><button class="tile" type="button" data-zoom-src="img/b3_d1.webp" data-zoom-alt="Cuello redondo · The Archive · Azul navy"><span class="im"><img src="img/b3_d1.webp" alt="Cuello redondo, buzo cuello redondo The Archive azul navy" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello redondo</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b3_d2z.webp" data-zoom-alt="Aplique siliconado · The Archive · Azul navy"><span class="im"><img src="img/b3_d2.webp" alt="Aplique siliconado, buzo cuello redondo The Archive azul navy" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b3_d3.webp" data-zoom-alt="Puño · The Archive · Azul navy"><span class="im"><img src="img/b3_d3.webp" alt="Puño, buzo cuello redondo The Archive azul navy" width="320" height="312" loading="lazy" decoding="async"></span><span class="cap">Puño</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b3_d4.webp" data-zoom-alt="Pretina · The Archive · Azul navy"><span class="im"><img src="img/b3_d4.webp" alt="Pretina, buzo cuello redondo The Archive azul navy" width="320" height="311" loading="lazy" decoding="async"></span><span class="cap">Pretina</span></button></li>
+</ul>
+<ul data-v="3">
+<li><button class="tile" type="button" data-zoom-src="img/b4_d1.webp" data-zoom-alt="Cuello redondo · The Archive · Vinotinto"><span class="im"><img src="img/b4_d1.webp" alt="Cuello redondo, buzo cuello redondo The Archive vinotinto" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello redondo</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b4_d2z.webp" data-zoom-alt="Aplique siliconado · The Archive · Vinotinto"><span class="im"><img src="img/b4_d2.webp" alt="Aplique siliconado, buzo cuello redondo The Archive vinotinto" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b4_d3.webp" data-zoom-alt="Puño · The Archive · Vinotinto"><span class="im"><img src="img/b4_d3.webp" alt="Puño, buzo cuello redondo The Archive vinotinto" width="320" height="312" loading="lazy" decoding="async"></span><span class="cap">Puño</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/b4_d4.webp" data-zoom-alt="Pretina · The Archive · Vinotinto"><span class="im"><img src="img/b4_d4.webp" alt="Pretina, buzo cuello redondo The Archive vinotinto" width="320" height="311" loading="lazy" decoding="async"></span><span class="cap">Pretina</span></button></li>
+</ul>
+</div>
+</div>
+<div class="panel"><header><p class="num">Buzo cuello redondo</p><h3 id="buzo-h" data-name>Lux non occidat</h3><p class="tag"><span data-color>Azul cielo</span></p></header>
+<div class="stage">
+<figure data-v="0" class="on"><img src="img/b1_p.webp" alt="Buzo cuello redondo Lux non occidat, color Azul cielo, vista de producto" width="1700" height="1116" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="1"><img src="img/b2_p.webp" alt="Buzo cuello redondo Lux non occidat, color Café, vista de producto" width="1700" height="1116" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="2"><img src="img/b3_p.webp" alt="Buzo cuello redondo The Archive, color Azul navy, vista de producto" width="1700" height="1116" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="3"><img src="img/b4_p.webp" alt="Buzo cuello redondo The Archive, color Vinotinto, vista de producto" width="1700" height="1116" loading="lazy" decoding="async" data-zoom></figure>
+</div>
+<p class="note" data-note aria-live="polite">Fachada del Externado y el lema <i>Lux non occidat</i> en trazo de grabado.</p>
+<div class="sw" role="group" aria-label="Elegir diseño y color">
+<button type="button" aria-pressed="true" data-photo="b1_m" data-name="Lux non occidat" data-color="Azul cielo" data-note="Fachada del Externado y el lema &lt;i&gt;Lux non occidat&lt;/i&gt; en trazo de grabado."><i style="background:#b9d0e6"></i><span><b>Lux</b>Azul cielo</span></button>
+<button type="button" aria-pressed="false" data-photo="b2_m" data-name="Lux non occidat" data-color="Café" data-note="Fachada del Externado y el lema &lt;i&gt;Lux non occidat&lt;/i&gt; en trazo de grabado."><i style="background:#4a2f25"></i><span><b>Lux</b>Café</span></button>
+<button type="button" aria-pressed="false" data-photo="b3_m" data-name="The Archive" data-color="Azul navy" data-note="&lt;i&gt;The Archive · Museo del Externado · 1886&lt;/i&gt;. Composición de archivo con sellos y fachada."><i style="background:#161f36"></i><span><b>Archive</b>Azul navy</span></button>
+<button type="button" aria-pressed="false" data-photo="b4_m" data-name="The Archive" data-color="Vinotinto" data-note="&lt;i&gt;The Archive · Museo del Externado · 1886&lt;/i&gt;. Composición de archivo con sellos y fachada."><i style="background:#5a1524"></i><span><b>Archive</b>Vinotinto</span></button>
+</div></div></div>
+</article>
+<div class="duo"><figure><img src="img/t_m1.webp" alt="Grupo de estudiantes en una mesa al aire libre con camisetas de la colección" width="1800" height="1011" loading="lazy" decoding="async" data-zoom></figure><figure><img src="img/t_m2.webp" alt="Persona sentada que sostiene la camiseta The Archive negra sobre una pila de prendas dobladas" width="1800" height="1011" loading="lazy" decoding="async" data-zoom></figure></div>
+<article class="item solo" id="camiseta" data-piece aria-labelledby="camiseta-h">
+<div class="piece">
+<div class="left"><div class="stage">
+<figure data-v="0" class="on"><img src="img/t1_p.webp" alt="Camiseta The Archive, color Negro, frente y espalda" width="1700" height="1113" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="1"><img src="img/t2_p.webp" alt="Camiseta The Archive, color Gris carbón, frente y espalda" width="1700" height="1113" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="2"><img src="img/t3_p.webp" alt="Camiseta Collage Externado, color Blanco, frente y espalda" width="1700" height="1113" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="3"><img src="img/t4_p.webp" alt="Camiseta Lux non occidat, color Verde, frente y espalda" width="1700" height="1113" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-v="4"><img src="img/t5_p.webp" alt="Camiseta Lux non occidat, color Blanco, frente y espalda" width="1700" height="1113" loading="lazy" decoding="async" data-zoom></figure>
+<button class="arrow prev" type="button" aria-label="Opción anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow next" type="button" aria-label="Opción siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p class="count" aria-hidden="true"><span data-count>1</span> / 5</p></div></div>
+<div class="panel"><header><p class="num">Camiseta</p><h3 id="camiseta-h" data-name>The Archive</h3><p class="tag"><span data-color>Negro</span></p></header><p class="note" data-note aria-live="polite"><i>The Archive · Museo del Externado · 1886</i>. Composición de archivo con sellos y fachada.</p>
+<div class="details" aria-label="Detalles de la prenda">
+<ul data-v="0" class="on">
+<li><button class="tile" type="button" data-zoom-src="img/t1_d1.webp" data-zoom-alt="Cuello · The Archive · Negro"><span class="im"><img src="img/t1_d1.webp" alt="Cuello, camiseta The Archive negro" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t1_d2z.webp" data-zoom-alt="Aplique siliconado · The Archive · Negro"><span class="im"><img src="img/t1_d2.webp" alt="Aplique siliconado, camiseta The Archive negro" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t1_d3.webp" data-zoom-alt="Manga · The Archive · Negro"><span class="im"><img src="img/t1_d3.webp" alt="Manga, camiseta The Archive negro" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Manga</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t1_d4.webp" data-zoom-alt="Dobladillo · The Archive · Negro"><span class="im"><img src="img/t1_d4.webp" alt="Dobladillo, camiseta The Archive negro" width="320" height="305" loading="lazy" decoding="async"></span><span class="cap">Dobladillo</span></button></li>
+</ul>
+<ul data-v="1">
+<li><button class="tile" type="button" data-zoom-src="img/t2_d1.webp" data-zoom-alt="Cuello · The Archive · Gris carbón"><span class="im"><img src="img/t2_d1.webp" alt="Cuello, camiseta The Archive gris carbón" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t2_d2z.webp" data-zoom-alt="Aplique siliconado · The Archive · Gris carbón"><span class="im"><img src="img/t2_d2.webp" alt="Aplique siliconado, camiseta The Archive gris carbón" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t2_d3.webp" data-zoom-alt="Manga · The Archive · Gris carbón"><span class="im"><img src="img/t2_d3.webp" alt="Manga, camiseta The Archive gris carbón" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Manga</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t2_d4.webp" data-zoom-alt="Dobladillo · The Archive · Gris carbón"><span class="im"><img src="img/t2_d4.webp" alt="Dobladillo, camiseta The Archive gris carbón" width="320" height="305" loading="lazy" decoding="async"></span><span class="cap">Dobladillo</span></button></li>
+</ul>
+<ul data-v="2">
+<li><button class="tile" type="button" data-zoom-src="img/t3_d1.webp" data-zoom-alt="Cuello · Collage Externado · Blanco"><span class="im"><img src="img/t3_d1.webp" alt="Cuello, camiseta Collage Externado blanco" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t3_d2z.webp" data-zoom-alt="Aplique siliconado · Collage Externado · Blanco"><span class="im"><img src="img/t3_d2.webp" alt="Aplique siliconado, camiseta Collage Externado blanco" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t3_d3.webp" data-zoom-alt="Manga · Collage Externado · Blanco"><span class="im"><img src="img/t3_d3.webp" alt="Manga, camiseta Collage Externado blanco" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Manga</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t3_d4.webp" data-zoom-alt="Dobladillo · Collage Externado · Blanco"><span class="im"><img src="img/t3_d4.webp" alt="Dobladillo, camiseta Collage Externado blanco" width="320" height="305" loading="lazy" decoding="async"></span><span class="cap">Dobladillo</span></button></li>
+</ul>
+<ul data-v="3">
+<li><button class="tile" type="button" data-zoom-src="img/t4_d1.webp" data-zoom-alt="Cuello · Lux non occidat · Verde"><span class="im"><img src="img/t4_d1.webp" alt="Cuello, camiseta Lux non occidat verde" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t4_d2z.webp" data-zoom-alt="Aplique siliconado · Lux non occidat · Verde"><span class="im"><img src="img/t4_d2.webp" alt="Aplique siliconado, camiseta Lux non occidat verde" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t4_d3.webp" data-zoom-alt="Manga · Lux non occidat · Verde"><span class="im"><img src="img/t4_d3.webp" alt="Manga, camiseta Lux non occidat verde" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Manga</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t4_d4.webp" data-zoom-alt="Dobladillo · Lux non occidat · Verde"><span class="im"><img src="img/t4_d4.webp" alt="Dobladillo, camiseta Lux non occidat verde" width="320" height="305" loading="lazy" decoding="async"></span><span class="cap">Dobladillo</span></button></li>
+</ul>
+<ul data-v="4">
+<li><button class="tile" type="button" data-zoom-src="img/t5_d1.webp" data-zoom-alt="Cuello · Lux non occidat · Blanco"><span class="im"><img src="img/t5_d1.webp" alt="Cuello, camiseta Lux non occidat blanco" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Cuello</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t5_d2z.webp" data-zoom-alt="Aplique siliconado · Lux non occidat · Blanco"><span class="im"><img src="img/t5_d2.webp" alt="Aplique siliconado, camiseta Lux non occidat blanco" width="560" height="560" loading="lazy" decoding="async"></span><span class="cap">Aplique siliconado</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t5_d3.webp" data-zoom-alt="Manga · Lux non occidat · Blanco"><span class="im"><img src="img/t5_d3.webp" alt="Manga, camiseta Lux non occidat blanco" width="320" height="318" loading="lazy" decoding="async"></span><span class="cap">Manga</span></button></li>
+<li><button class="tile" type="button" data-zoom-src="img/t5_d4.webp" data-zoom-alt="Dobladillo · Lux non occidat · Blanco"><span class="im"><img src="img/t5_d4.webp" alt="Dobladillo, camiseta Lux non occidat blanco" width="320" height="305" loading="lazy" decoding="async"></span><span class="cap">Dobladillo</span></button></li>
+</ul>
+</div>
+<div class="sw" role="group" aria-label="Elegir diseño y color">
+<button type="button" aria-pressed="true" data-photo="" data-name="The Archive" data-color="Negro" data-note="&lt;i&gt;The Archive · Museo del Externado · 1886&lt;/i&gt;. Composición de archivo con sellos y fachada."><i style="background:#151515"></i><span><b>Archive</b>Negro</span></button>
+<button type="button" aria-pressed="false" data-photo="" data-name="The Archive" data-color="Gris carbón" data-note="&lt;i&gt;The Archive · Museo del Externado · 1886&lt;/i&gt;. Composición de archivo con sellos y fachada."><i style="background:#3f3f41"></i><span><b>Archive</b>Gris carbón</span></button>
+<button type="button" aria-pressed="false" data-photo="" data-name="Collage Externado" data-color="Blanco" data-note="Collage gráfico azul con arquitectura, libros y un sol naciente."><i style="background:#f6f6f4"></i><span><b>Collage</b>Blanco</span></button>
+<button type="button" aria-pressed="false" data-photo="" data-name="Lux non occidat" data-color="Verde" data-note="Fachada del Externado y el lema &lt;i&gt;Lux non occidat&lt;/i&gt; en trazo de grabado."><i style="background:#173a2c"></i><span><b>Lux</b>Verde</span></button>
+<button type="button" aria-pressed="false" data-photo="" data-name="Lux non occidat" data-color="Blanco" data-note="Fachada del Externado y el lema &lt;i&gt;Lux non occidat&lt;/i&gt; en trazo de grabado."><i style="background:#f6f6f4"></i><span><b>Lux</b>Blanco</span></button>
+</div>
+</div></div></article>
+</section>
+
+<section class="sec" id="gorras" aria-labelledby="s3-h">
+<header>
+<p class="big" aria-hidden="true">03</p>
+<div><p class="eyebrow">Gorras</p><h2 id="s3-h">Legado externadista</h2></div>
+<div><p class="insp"><b>Inspiración</b>Historia, identidad y tradición universitaria.</p><p class="desc">Bordados tipográficos, año de fundación, referencias patrimoniales y símbolos gráficos reinterpretados para crear accesorios atemporales.</p></div>
+</header>
+<figure class="banner"><img src="img/g_all.webp" alt="Tres gorras apiladas: blanca con sol bordado, azul navy con el lema y vinotinto con 1886" width="1800" height="1011" loading="lazy" decoding="async"></figure>
+<article class="item wide" id="gorra" data-piece aria-labelledby="gorra-h">
+<div class="photo full">
+<figure data-ph="g1_f" class="on"><img src="img/g1_f.webp" alt="Gorra Lux non occidat azul navy sobre una base y modelo con camiseta blanca que la lleva puesta" width="2000" height="1123" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-ph="g2_f"><img src="img/g2_f.webp" alt="Gorra Sol Externado blanca sobre una base y modelo con camiseta blanca que la lleva puesta" width="2000" height="1123" loading="lazy" decoding="async" data-zoom></figure>
+<figure data-ph="g3_f"><img src="img/g3_f.webp" alt="Gorra Desde 1886 vinotinto sobre una base y modelo con camiseta blanca que la lleva puesta" width="2000" height="1123" loading="lazy" decoding="async" data-zoom></figure>
+<button class="arrow prev" type="button" aria-label="Opción anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow next" type="button" aria-label="Opción siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p class="count" aria-hidden="true"><span data-count>1</span> / 3</p></div>
+<div class="panel bar"><header><p class="num">Gorra</p><h3 id="gorra-h" data-name>Lux non occidat</h3><p class="tag"><span data-color>Azul navy</span></p></header><p class="note" data-note aria-live="polite">Bordado tipográfico «Externado» en arco, con el sol y el lema institucional.</p>
+<div class="sw" role="group" aria-label="Elegir diseño y color">
+<button type="button" aria-pressed="true" data-photo="g1_f" data-name="Lux non occidat" data-color="Azul navy" data-note="Bordado tipográfico «Externado» en arco, con el sol y el lema institucional."><i style="background:#1d2b45"></i><span><b>Lux</b>Azul navy</span></button>
+<button type="button" aria-pressed="false" data-photo="g2_f" data-name="Sol Externado" data-color="Blanco" data-note="Bordado del sol de rayos sobre la palabra «Externado»."><i style="background:#f4f2ee"></i><span><b>Sol</b>Blanco</span></button>
+<button type="button" aria-pressed="false" data-photo="g3_f" data-name="Desde 1886" data-color="Vinotinto" data-note="Bordado tipográfico «Externado» en arco con el año de fundación, 1886."><i style="background:#5c1626"></i><span><b>1886</b>Vinotinto</span></button>
+</div>
+</div></article>
+</section>
+</main>
+
+<style>
+.cta{background:var(--green);color:#f3ecdc;text-align:center;padding:clamp(36px,5vw,64px) 16px}
+.cta p{margin:0 0 18px;font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.1;text-wrap:balance}
+.wabtn,.wafab{display:inline-flex;align-items:center;gap:10px;background:#1f8f55;color:#fff;text-decoration:none;font-weight:600;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.25);transition:transform .15s,background .2s}
+.wabtn:hover,.wafab:hover{background:#18764a;transform:translateY(-2px)}
+.wabtn{padding:14px 26px;font-size:.84rem;letter-spacing:.06em}
+.wabtn svg,.wafab svg{width:24px;height:24px;flex:none}
+.wafab{position:fixed;right:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);z-index:30;padding:12px 18px 12px 14px;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:520px){.wafab{padding:13px}.wafab span{display:none}}
+.legal{margin:0 auto;padding:clamp(36px,5vw,64px) clamp(16px,6vw,96px) 0;max-width:calc(86ch + 2*clamp(16px,6vw,96px));text-align:center;font-size:.92rem;color:#3c443e}
+.foot{padding:clamp(28px,4vw,56px) clamp(16px,6vw,96px);display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between}
+.foot img{height:34px;width:auto}
+.foot p{margin:0;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);max-width:60ch}
+.foot a{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--green)}
+dialog.zoom{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
+dialog.zoom::backdrop{background:rgba(8,14,11,.92)}
+dialog.zoom img{max-width:96vw;max-height:88vh;width:auto;height:auto;background:var(--card)}
+dialog.zoom p{color:#fff;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin:10px 0 0;text-align:center}
+dialog.zoom button{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid #fff;background:rgba(0,0,0,.4);color:#fff;font-size:1.3rem;line-height:1}
+</style>
+<div class="cta"><p>¿Quieres llevar esta colección a tu boutique?</p><a class="wabtn" href="https://wa.me/573123073021?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20colecci%C3%B3n%20Boutique%20Externado%202027." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.500h16v10.500H10.500L6 20v-4H4z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M8 9.500h8M8 12.500h5" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg><span>Escríbenos por WhatsApp · 312 307 3021</span></a></div>
+<a class="wafab" href="https://wa.me/573123073021?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20colecci%C3%B3n%20Boutique%20Externado%202027." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al 312 307 3021"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.500h16v10.500H10.500L6 20v-4H4z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M8 9.500h8M8 12.500h5" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg><span>WhatsApp</span></a>
+<p class="legal">Los diseños presentados son propiedad intelectual e industrial de Serranía (Giraffe Inbound S.A.S.), protegidos por la Ley 23 de 1982, la Decisión Andina 486 de 2000 y el Código Penal Colombiano (arts. 270-272). Su reproducción o uso sin autorización está prohibido expresamente por el propietario de estos derechos.</p>
+<footer class="foot">
+<a href="https://catalogo.serrania.co/catalogo/" target="_blank" rel="noopener" aria-label="Serranía, abrir catálogo"><img src="img/serrania.png" alt="Serranía" width="640" height="122" loading="lazy" decoding="async"></a>
+<p>Boutique Externado 2027. Propuesta de colección desarrollada por Serranía para la Universidad Externado de Colombia.</p>
+<a href="#concepto">Volver arriba</a>
+</footer>
+<dialog class="zoom" id="zoom" aria-label="Imagen ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""><p></p></dialog>
+<script>
+(function(){
+  document.querySelectorAll('[data-piece]').forEach(function(p){
+    var sw=[].slice.call(p.querySelectorAll('.sw button')),n=sw.length,cur=0;
+    var name=p.querySelector('[data-name]'),color=p.querySelector('[data-color]'),note=p.querySelector('[data-note]'),count=p.querySelector('[data-count]');
+    function show(i){
+      i=(i+n)%n;cur=i;var b=sw[i];
+      [].forEach.call(p.querySelectorAll('[data-ph]'),function(e){e.classList.toggle('on',e.dataset.ph===b.dataset.photo)});
+      [].forEach.call(p.querySelectorAll('[data-v]'),function(e){e.classList.toggle('on',+e.dataset.v===i)});
+      sw.forEach(function(s,k){s.setAttribute('aria-pressed',k===i?'true':'false')});
+      name.textContent=b.dataset.name;color.textContent=b.dataset.color;note.innerHTML=b.dataset.note;count.textContent=i+1;
+    }
+    sw.forEach(function(b,i){b.addEventListener('click',function(){show(i)})});
+    p.querySelector('.prev').addEventListener('click',function(){show(cur-1)});
+    p.querySelector('.next').addEventListener('click',function(){show(cur+1)});
+    p.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();show(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1)}});
+  });
+  var dlg=document.getElementById('zoom'),zi=dlg.querySelector('img'),zp=dlg.querySelector('p');
+  function open(src,alt){zi.src=src;zi.alt=alt;zp.textContent=alt;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');}
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('.tile');
+    if(t){open(t.dataset.zoomSrc,t.dataset.zoomAlt);return;}
+    if(e.target.matches('img[data-zoom]')){open(e.target.currentSrc||e.target.src,e.target.alt);return;}
+    if(e.target===dlg||e.target.closest('dialog.zoom button'))dlg.close();
+  });
+  var links=[].slice.call(document.querySelectorAll('.nav ul a'));
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('#concepto,.sec').forEach(function(s){io.observe(s)});}
+})();
+</script>
+</body>
+</html>
